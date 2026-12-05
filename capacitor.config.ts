@@ -20,7 +20,7 @@ const config: CapacitorConfig = {
   plugins: {
     GoogleAuth: {
       scopes: ['profile', 'email'],
-      serverClientId: '103522205562-b9r1r76scj8g7btrhfs8a209t7h6j3s1.apps.googleusercontent.com',
+      serverClientId: '177060937679-3kiuops35o790c865ccmplieprf79kik.apps.googleusercontent.com',
       forceCodeForRefreshToken: true
     }
   },

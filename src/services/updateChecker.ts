@@ -2,8 +2,8 @@
 import { Capacitor } from '@capacitor/core';
 import { getApiUrl } from './spotifyPlayer';
 
-export const CURRENT_CLIENT_VERSION = '3.1.0';
-export const CURRENT_BUILD_TIMESTAMP = '2026.11';
+export const CURRENT_CLIENT_VERSION = '3.1.1';
+export const CURRENT_BUILD_TIMESTAMP = '2026.12';
 export const CURRENT_CLIENT_COMMIT: string = import.meta.env.VITE_GIT_COMMIT_SHA || '1762834'; // Commit inyectado automáticamente en build
 
 function isVersionHigher(remote: string, current: string): boolean {

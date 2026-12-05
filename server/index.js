@@ -553,7 +553,7 @@ app.post('/api/auth/google-login', async (req, res) => {
     const allowedClientIds = [
       process.env.GOOGLE_CLIENT_ID,
       process.env.GOOGLE_CLIENT_ID_APP,
-      '103522205562-b9r1r76scj8g7btrhfs8a209t7h6j3s1.apps.googleusercontent.com'
+      '177060937679-3kiuops35o790c865ccmplieprf79kik.apps.googleusercontent.com'
     ].filter(Boolean);
 
     if (allowedClientIds.length > 0) {
@@ -1452,8 +1452,8 @@ async function getLatestGitHubPatch() {
 app.get('/api/app/version', async (req, res) => {
   res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
   const ghPatch = await getLatestGitHubPatch();
-  const serverVersion = process.env.APP_VERSION || '3.1.0';
-  const serverBuild = process.env.APP_BUILD || '2026.11';
+  const serverVersion = process.env.APP_VERSION || '3.1.1';
+  const serverBuild = process.env.APP_BUILD || '2026.12';
 
   res.json({
     version: serverVersion,
